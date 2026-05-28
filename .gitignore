@@ -1,14 +1,13 @@
-# CDS API credential
+# Credentials
 .cdsapirc
 
-# Raw ERA5/ERA5-Land data
+# Raw ERA5/ERA5-Land NetCDF data
 data_raw/*.nc
-data_raw/*.grib
-data_raw/*.zip
+data_raw_map/*.nc
+*.grib
+*.zip
 
 # Python cache
 __pycache__/
 *.pyc
-
-# Jupyter checkpoints
 .ipynb_checkpoints/
