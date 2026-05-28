@@ -1,0 +1,14 @@
+# CDS API credential
+.cdsapirc
+
+# Raw ERA5/ERA5-Land data
+data_raw/*.nc
+data_raw/*.grib
+data_raw/*.zip
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
